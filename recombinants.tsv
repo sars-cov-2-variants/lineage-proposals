@@ -143,8 +143,8 @@ Singapore/Y25R23MSC209/2025|EPI_ISL_19889741	#2651			https://github.com/sars-cov
 EPI_ISL_19888024	#2625			https://github.com/sars-cov-2-variants/lineage-proposals/issues/2625
 EPI_ISL_19880971	#2625			https://github.com/sars-cov-2-variants/lineage-proposals/issues/2625
 EPI_ISL_19891923	#2625			https://github.com/sars-cov-2-variants/lineage-proposals/issues/2625
-C_AA109986.1	#2655			https://github.com/sars-cov-2-variants/lineage-proposals/issues/2655
-C_AA109989.1	#2655			https://github.com/sars-cov-2-variants/lineage-proposals/issues/2655
+	#2655	C_AA109986.1		https://github.com/sars-cov-2-variants/lineage-proposals/issues/2655
+	#2655	C_AA109989.1		https://github.com/sars-cov-2-variants/lineage-proposals/issues/2655
 EPI_ISL_19895538	#2625			https://github.com/sars-cov-2-variants/lineage-proposals/issues/2625
 EPI_ISL_19897234	#2625			https://github.com/sars-cov-2-variants/lineage-proposals/issues/2625
 EPI_ISL_19900315	#2625			https://github.com/sars-cov-2-variants/lineage-proposals/issues/2625
@@ -829,3 +829,9 @@ EPI_ISL_20602707	#3599			https://github.com/sars-cov-2-variants/lineage-proposal
 EPI_ISL_20602666	#3599			https://github.com/sars-cov-2-variants/lineage-proposals/issues/3599
 EPI_ISL_20602656	#3599			https://github.com/sars-cov-2-variants/lineage-proposals/issues/3599
 EPI_ISL_29602994	#3599			https://github.com/sars-cov-2-variants/lineage-proposals/issues/3599
+Canada/ON-PHL-202605802/2026|EPI_ISL_20593734	#3629			https://github.com/sars-cov-2-variants/lineage-proposals/issues/3629
+Canada/ON-HRL-20261032564661-v1/2026|EPI_ISL_20606168	#3629			https://github.com/sars-cov-2-variants/lineage-proposals/issues/3629
+Finland/THL-064276/2026|EPI_ISL_20596504	#3630			https://github.com/sars-cov-2-variants/lineage-proposals/issues/3630
+Finland/THL-064278/2026|EPI_ISL_20596506	#3630			https://github.com/sars-cov-2-variants/lineage-proposals/issues/3630
+Finland/THL-067618/2026|EPI_ISL_20596507	#3630			https://github.com/sars-cov-2-variants/lineage-proposals/issues/3630
+Finland/THL-067619/2026|EPI_ISL_20596508	#3630			https://github.com/sars-cov-2-variants/lineage-proposals/issues/3630
